@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lab: Peer Exchange — Build the Method</title>
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar" aria-hidden="true"><div class="fill" id="progressFill"></div></div>
+
+<section class="cover" id="cover">
+  <div class="cover-inner">
+    <span class="badge-pill"><span class="dot"></span>Practical Lab · 65 minutes</span>
+    <div class="meta">Section 4.1 Build the Method · AAI-E-MC4-S01-LAB03</div>
+    <h1>Peer Exchange: Build the Method</h1>
+    <p class="lead">Today you trade method records with another team, run each other's method on fresh input, and turn what you find into real fixes — before anyone explains anything out loud.</p>
+    <div class="facts">
+      <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>65 minutes</span>
+      <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Bring your Lab 2 method record</span>
+      <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8.5 12a3.5 3.5 0 0 1 7 0"/><circle cx="12" cy="16" r="1"/><path d="M3 3l18 18"/></svg>Works without internet</span>
+    </div>
+    <button type="button" class="btn start" id="startBtn">Start the exchange
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="cover-hint">11 slides · your answers save on this device as you go</p>
+  </div>
+</section>
+
+<main class="wrap deck" id="deck" hidden>
+
+<section class="card lane page" aria-labelledby="laneH">
+  <h2 id="laneH" class="h3">Choose your group</h2>
+  <p class="hint">Only the examples change. The exchange and the checking stay the same.</p>
+  <div class="seg" role="group" aria-label="Your group">
+    <button type="button" data-lane="iti" aria-pressed="true">ITI trade</button>
+    <button type="button" data-lane="college" aria-pressed="false">College first year</button>
+  </div>
+  <p class="lane-eg" id="laneEg"></p>
+
+  <nav class="plan" aria-label="Jump to a step">
+    <p class="hint small plan-h">Tap any step below to jump straight to it.</p>
+    <ol class="p7">
+      <li><button type="button" class="plan-link" data-goto="2"><span class="m">5 min</span>Get ready</button></li>
+      <li><button type="button" class="plan-link" data-goto="3"><span class="m">10 min</span>Swap records</button></li>
+      <li><button type="button" class="plan-link" data-goto="4"><span class="m">15 min</span>Run your partner's method</button></li>
+      <li><button type="button" class="plan-link" data-goto="5"><span class="m">10 min</span>Give feedback</button></li>
+      <li><button type="button" class="plan-link" data-goto="6"><span class="m">10 min</span>Compare approaches</button></li>
+      <li><button type="button" class="plan-link" data-goto="7"><span class="m">10 min</span>Revise your method</button></li>
+      <li><button type="button" class="plan-link" data-goto="8"><span class="m">5 min</span>Reflect and submit</button></li>
+    </ol>
+  </nav>
+</section>
+
+<section class="card rules page" aria-labelledby="rulesH">
+  <h2 id="rulesH" class="h3">Help rules</h2>
+  <div class="cols3">
+    <div><h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>You may</h3>
+      <ul><li>Ask the facilitator to explain an instruction on this sheet.</li><li>Use your Lab 2 method record and Method Build Card.</li><li>Use a fresh practice input, clearly marked as made up.</li></ul></div>
+    <div><h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>You may not</h3>
+      <ul><li>Explain your method out loud while your partner runs it.</li><li>Rewrite your partner's method for them.</li><li>Copy your partner's reference pack as your own.</li><li>Use real personal or private data.</li></ul></div>
+    <div><h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Do on your own</h3>
+      <ul><li>The feedback you give.</li><li>Your comparison notes.</li><li>Your revised method.</li><li>Your reflection.</li></ul></div>
+  </div>
+</section>
+
+<!-- 1 -->
+<section class="step page" id="s1">
+  <div class="step-head"><span class="num">1</span><svg class="i step-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1"/><path d="M9 12l2 2 4-4"/></svg><h2>Get ready</h2><span class="m">5 min</span></div>
+  <ul class="ticks">
+    <li><label><input type="checkbox" data-k="g1"> I have my Lab 2 method record: instruction set, reference pack and checkpoint.</label></li>
+    <li><label><input type="checkbox" data-k="g2"> I have a fresh practice input for this exchange. It is clearly marked as made up.</label></li>
+    <li><label><input type="checkbox" data-k="g3"> I know who my exchange partner is.</label></li>
+  </ul>
+  <label class="f"><span>Task name (from Lab 2)</span><input type="text" data-k="task" data-ph="task"></label>
+  <details class="help">
+    <summary>Sharing a device, slow internet or no internet?</summary>
+    <p><strong>Sharing one device:</strong> take turns. Person A runs their partner's method on Steps 3 to 4 while Person B works on paper, then swap. Use the same device for both exchanges.</p>
+    <p><strong>Slow or no internet:</strong> this page does not need internet after it opens. Your work saves on this device. Download your record at the end.</p>
+    <p><strong>No device at all:</strong> ask for the printed sheet and swap paper copies. The exchange works the same way on paper.</p>
+  </details>
+</section>
+
+<!-- 2 -->
+<section class="step page" id="s2">
+  <div class="step-head"><span class="num">2</span><svg class="i step-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h12l-3-3"/><path d="M19 7l-3 3"/><path d="M17 17H5l3 3"/><path d="M5 17l3-3"/></svg><h2>Swap records</h2><span class="m">10 min</span></div>
+  <p class="hint">Hand over your full instruction set and reference pack — nothing more. Do not explain anything yet.</p>
+  <label class="f"><span>Partner's name or initials</span><input type="text" data-k="partnerName" placeholder="Example: R.K."></label>
+  <label class="f"><span>Partner's task name</span><input type="text" data-k="partnerTask" data-ph="partnerTask"></label>
+  <ul class="ticks">
+    <li><label><input type="checkbox" data-k="sw1"> I gave my partner my full instruction set and reference pack, nothing more.</label></li>
+    <li><label><input type="checkbox" data-k="sw2"> I received my partner's instruction set and reference pack.</label></li>
+    <li><label><input type="checkbox" data-k="sw3"> Neither of us has explained our method out loud yet.</label></li>
+  </ul>
+</section>
+
+<!-- 3 -->
+<section class="step page" id="s3">
+  <div class="step-head"><span class="num">3</span><svg class="i step-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5v-7z"/></svg><h2>Run your partner's method</h2><span class="m">15 min</span></div>
+  <div class="rule-box"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9l8 6M16 9l-8 6"/></svg>
+    <p><strong>No talking help.</strong> Follow only your partner's written instructions and reference pack, with your own practice input. If something is unclear, write down the question — do not ask them to explain.</p></div>
+  <fieldset class="f"><legend>How did it go?</legend>
+    <div class="chips">
+      <label><input type="radio" name="runres" value="Ran it with no help" data-k="runRes"> Ran it with no help</label>
+      <label><input type="radio" name="runres" value="Got stuck, then carried on" data-k="runRes"> Got stuck, then carried on</label>
+      <label><input type="radio" name="runres" value="Could not finish" data-k="runRes"> Could not finish</label>
+    </div></fieldset>
+  <label class="f"><span>Where exactly did the instructions break down, or leave something to guess?</span><textarea rows="3" data-k="stuck" data-ph="stuck"></textarea></label>
+  <label class="f"><span>Did the output match their stated output format, exactly?</span><input type="text" data-k="matched" data-ph="matched"></label>
+</section>
+
+<!-- 4 -->
+<section class="step page" id="s4">
+  <div class="step-head"><span class="num">4</span><svg class="i step-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h2>Give structured feedback</h2><span class="m">10 min</span></div>
+  <p class="hint">Specific beats nice. Point to exactly where it helped or where it broke.</p>
+  <label class="f"><span>One thing that worked well in their method</span><input type="text" data-k="good" data-ph="good"></label>
+  <label class="f"><span>One thing that was unclear or missing</span><input type="text" data-k="gap" data-ph="gap"></label>
+  <label class="f"><span>One concrete suggestion for their checkpoint or stop rule</span><textarea rows="2" data-k="suggestion" data-ph="suggestion"></textarea></label>
+  <label class="f"><span>Your initials, so your partner knows who gave this feedback</span><input type="text" data-k="fbInitials" placeholder="Example: A.P."></label>
+</section>
+
+<!-- 5 -->
+<section class="step page" id="s5">
+  <div class="step-head"><span class="num">5</span><svg class="i step-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg><h2>Compare approaches</h2><span class="m">10 min</span></div>
+  <p class="hint">Fill both sides from the two written instruction sets, not from memory.</p>
+  <div class="grid2">
+    <label class="f"><span>My goal (one line)</span><input type="text" data-k="myGoal" data-ph="myGoal"></label>
+    <label class="f"><span>Their goal (one line)</span><input type="text" data-k="theirGoal" data-ph="theirGoal"></label>
+  </div>
+  <div class="grid2">
+    <label class="f"><span>My checkpoint: placed before which step?</span><input type="text" data-k="myCheck" placeholder="Example: before step 3"></label>
+    <label class="f"><span>Their checkpoint: placed before which step?</span><input type="text" data-k="theirCheck" placeholder="Example: before step 2"></label>
+  </div>
+  <div class="grid2">
+    <label class="f"><span>My known limits</span><input type="text" data-k="myLimits" data-ph="limits"></label>
+    <label class="f"><span>Their known limits</span><input type="text" data-k="theirLimits" placeholder="Example: cannot decide what to reorder"></label>
+  </div>
+  <label class="f"><span>What is the biggest difference between the two methods, and why do you think it happened?</span><textarea rows="3" data-k="diff" data-ph="diff"></textarea></label>
+</section>
+
+<!-- 6 -->
+<section class="step page" id="s6">
+  <div class="step-head"><span class="num">6</span><svg class="i step-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z"/></svg><h2>Revise your method</h2><span class="m">10 min</span></div>
+  <p class="hint">Use the feedback you received in Step 4, not the feedback you gave.</p>
+  <label class="f"><span>What will you change in your method, based on the feedback you received?</span><textarea rows="3" data-k="change" data-ph="change"></textarea></label>
+  <div class="grid4">
+    <label class="f"><span>Method name</span><input type="text" data-k="mname"></label>
+    <label class="f"><span>Owner</span><input type="text" data-k="owner" placeholder="Your name"></label>
+    <label class="f"><span>Date</span><input type="text" data-k="mdate"></label>
+    <label class="f"><span>Version</span><input type="text" data-k="ver" placeholder="v1.2"></label>
+  </div>
+  <label class="f"><span>Known limits: what this method still cannot do, or problems not solved</span><textarea rows="2" data-k="limits" data-ph="limits"></textarea></label>
+</section>
+
+<!-- 7 -->
+<section class="step page" id="s7">
+  <div class="step-head"><span class="num">7</span><svg class="i step-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22V3a1 1 0 0 1 1-1h11l4 4v3"/><path d="M15 2v5h5"/><path d="M4 15l4-2 3 2 4-2 3 2"/></svg><h2>Reflect and submit</h2><span class="m">5 min</span></div>
+  <label class="f"><span>What did running someone else's method teach you about writing instructions?</span><textarea rows="2" data-k="r1"></textarea></label>
+  <label class="f"><span>What will you check for next time you write a method?</span><textarea rows="2" data-k="r2"></textarea></label>
+
+  <div class="card evidence">
+    <h3>Evidence checklist</h3>
+    <p class="hint">Submit all five. The facilitator checks these, not their memory of the lab.</p>
+    <ul class="ev" id="evList"></ul>
+    <p class="tally" id="evTally" aria-live="polite"></p>
+    <div class="tbtns">
+      <button type="button" class="btn" id="dlBtn"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>Download my exchange record</button>
+      <button type="button" class="btn ghost" id="printBtn">Print</button>
+      <button type="button" class="btn ghost" id="clearBtn">Clear all</button>
+    </div>
+    <p class="saved" id="saved" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="rubric page" aria-labelledby="rubH">
+  <h2 id="rubH">How your work is checked</h2>
+  <h3 class="sub">Must-pass rules</h3>
+  <p class="hint">You must meet all three. If one is missed, the lab is "not yet", however strong the rest is.</p>
+  <ol class="gates">
+    <li><strong>A real exchange.</strong> Your partner ran your method from your writing alone, with no talking help from you — and you did the same with theirs.</li>
+    <li><strong>Specific feedback.</strong> Your feedback names what worked, what was unclear, and one concrete suggestion — not just "good job".</li>
+    <li><strong>All five evidence items</strong> are submitted.</li>
+  </ol>
+  <h3 class="sub">Quality levels</h3>
+  <p class="hint small">The four levels: 1 Not demonstrated (not shown yet), 2 Emerging (starting), 3 Meets standard (the pass level), 4 Secure transfer (strong, ready to use again). Tap a row to see each level.</p>
+  <div id="rubricRows"></div>
+  <h3 class="sub">Two examples</h3>
+  <div class="cols2">
+    <div class="card ex"><h4>Just passes</h4><p>The partner ran the method with no talking help and logged exactly where it got stuck. Feedback names one strength and one gap, with a concrete suggestion. The comparison notes a real difference between the two checkpoints. The revised method has owner, date, version and an updated limit.</p></div>
+    <div class="card ex"><h4>Not yet</h4><p>The learner talked their partner through the method while it ran, and the feedback just says "it was fine". No real difference is named in the comparison. Two must-pass rules are missed, so it is not yet, even though the exchange record looks complete.</p></div>
+  </div>
+  <p class="hint small">Neat design does not earn extra marks. Clear, complete evidence does.</p>
+</section>
+
+<section class="page done-page">
+  <div class="done-badge"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg></div>
+  <h2>That's the whole lab.</h2>
+  <p class="hint">Go back to Step 7 to download or print your exchange record if you have not already.</p>
+  <button type="button" class="btn ghost" id="restartBtn">Back to the start screen</button>
+  <footer>
+    <dl>
+      <dt>Segment</dt><dd class="mono">AAI-E-MC4-S01-LAB03</dd>
+      <dt>Module</dt><dd>AAI-E-MC4 · Section 4.1 Build the Method</dd>
+      <dt>Type</dt><dd>Practical Lab Task · 1.1 hours</dd>
+      <dt>Mapped criteria</dt><dd class="mono">PC 1.1 to 1.4, PC 2.1 to 2.5</dd>
+    </dl>
+    <p>All examples are made up. Swift AI Academy · Draft for review</p>
+  </footer>
+</section>
+
+</main>
+
+<footer class="deck-foot" id="deckFoot" hidden>
+  <button type="button" class="navbtn back" id="backBtn">
+    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    Back
+  </button>
+  <div class="deck-progress">
+    <div class="bar"><div class="fill" id="deckFill"></div></div>
+    <span id="deckCount">1 / 11</span>
+  </div>
+  <button type="button" class="navbtn next" id="nextBtn">
+    Next
+    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+  </button>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
